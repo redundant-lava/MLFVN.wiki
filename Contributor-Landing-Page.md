@@ -20,6 +20,6 @@ Are you interested in helping us implement the MLF Visual Novel? Here's how you 
 
 2. Clone this repository into your Ren'Py projects folder. Refresh Ren'Py and the MLFVN project should appear. Now you can edit the project locally directly in Ren'Py. If you've never used GitHub before, take a look at the [GitHub Quickstart](https://docs.github.com/en/get-started/quickstart) guide to learn how to clone and fork repositories and push code to your own branch.
 
-3. Take a look at our [current issues](https://github.com/redundant-lava/MLFVN/issues) and [project board](https://github.com/users/redundant-lava/projects/1/views/2). These are the tasks the coding team is currently working on. If you would like to be added as a contributor please contact redundantlava@gmail.com
+3. Take a look at our [current issues](https://github.com/redundant-lava/MLFVN/issues) and [project board](https://github.com/users/redundant-lava/projects/1/views/2?layout=board). These are the tasks the coding team is currently working on. If you would like to be added as a contributor please contact redundantlava@gmail.com
 
 
