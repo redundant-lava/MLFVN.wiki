@@ -22,4 +22,22 @@ Are you interested in helping us implement the MLF Visual Novel? Here's how you 
 
 3. Take a look at our [current issues](https://github.com/redundant-lava/MLFVN/issues) and [project board](https://github.com/users/redundant-lava/projects/1/views/2?layout=board). These are the tasks the coding team is currently working on. If you would like to be added as a contributor please contact redundantlava@gmail.com
 
+## Quickstart
+
+Software Requirements:
+- Ren'Py
+- git
+- git-lfs (for large files only)
+
+To install `git-lfs`, run `brew install git-lfs` (Home-brew) or `port install git-lfs` (MacPorts). You only need to do this if you are working with files larger than 100MB, like the final build files.  
+
+In your local Ren'Py projects directory, clone the current MLFVN repository:  
+`git clone https://github.com/redundant-lava/MLFVN.git`  
+
+In the Ren'Py main menu, click **Refresh** and you should see a new project called MLFVN. Click on it to edit your local clone of the VN.
+
+To add a fork, in your cloned repo directory type   
+`git remote add upstream https://github.com/redundant-lava/MLFVN.git`
+
+You can now commit and push to this fork and the repo admins can review your code.
 
