@@ -16,7 +16,7 @@ Are you a writer, artist, or other creative contributor to the MLF Visual Novel?
 # Code Contributors
 Are you interested in helping us implement the MLF Visual Novel? Here's how you can get started:
 
-1. Install Ren'Py on your computer. Make sure to set your projects directory to a place you remember. If you've never used Ren'Py before, I recommend playing through the included Tutorial and taking a look at the Ren'Py Quickstart guide.
+1. [Install Ren'Py](https://www.renpy.org) on your computer. Make sure to set your projects directory to a place you remember. If you've never used Ren'Py before, I recommend playing through the included Tutorial and taking a look at the [Ren'Py Quickstart](https://www.renpy.org/doc/html/quickstart.html) guide.
 
 2. Clone this repository into your Ren'Py projects folder. Refresh Ren'Py and the MLFVN project should appear. Now you can edit the project locally directly in Ren'Py. If you've never used GitHub before, take a look at the GitHub Quickstart guide to learn how to clone and fork repositories and push code to your own branch.
 
