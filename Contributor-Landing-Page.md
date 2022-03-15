@@ -4,8 +4,8 @@ Welcome to the MLFVN wiki!
 Are you a writer, artist, or other creative contributor to the MLF Visual Novel? Here's how you can use this repo:
 
 - Download the most recent build of the MLF VN. Unzip the file and run the .exe file to play the VN and see what is currently implemented
-> [MLF VN for Windows and Linux](https://github.com/redundant-lava/MLFVN/blob/main/mlfvn-1.0-pc.zip)  
-> [MLF VN for Mac OS](https://github.com/redundant-lava/MLFVN/blob/main/mlfvn-1.0-mac.zip)    
+> [MLF VN for Windows and Linux](https://drive.google.com/file/d/1Q4xvcPu3Qd2hoAi62wmsScL3JM6nfA1o/view?usp=sharing)  
+> [MLF VN for Mac OS](https://drive.google.com/file/d/1DLoQttXzhOxoWKUDggnqg7e3oaszUkY2/view?usp=sharing)    
 
 *If you want to see developer notes, you can turn on **Developer Mode** in the Preferences Menu.*
 
@@ -29,9 +29,6 @@ Are you interested in helping us implement the MLF Visual Novel? Here's how you 
 Software Requirements:
 - Ren'Py
 - git
-- git-lfs (for large files only)
-
-To install `git-lfs`, run `brew install git-lfs` (Home-brew) or `port install git-lfs` (MacPorts). You only need to do this if you are working with files larger than 100MB, like the final build files.  
 
 In your local Ren'Py projects directory, clone the current MLFVN repository:  
 `git clone https://github.com/redundant-lava/MLFVN.git`  
