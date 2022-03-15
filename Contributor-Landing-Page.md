@@ -5,7 +5,9 @@ Are you a writer, artist, or other creative contributor to the MLF Visual Novel?
 
 - Download the most recent build of the MLF VN. Unzip the file and run the .exe file to play the VN and see what is currently implemented
 > [MLF VN for Windows and Linux](https://github.com/redundant-lava/MLFVN/blob/main/mlfvn-1.0-pc.zip)  
-> [MLF VN for Mac OS](https://github.com/redundant-lava/MLFVN/blob/main/mlfvn-1.0-mac.zip)  
+> [MLF VN for Mac OS](https://github.com/redundant-lava/MLFVN/blob/main/mlfvn-1.0-mac.zip)    
+
+*If you want to see developer notes, you can turn on **Developer Mode** in the Preferences Menu.*
 
 - View current tasks the coding team is working on [in the projects tab](https://github.com/users/redundant-lava/projects/1/views/2?layout=board). Here you can see what we're doing, what we've completed, and what is coming next. 
 
